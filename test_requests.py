@@ -1,8 +1,11 @@
 import requests
+from utilities.configurations import *
+from utilities.resources import *
 import json
-
-response = requests.get('http://216.10.245.166/Library/GetBook.php',
-                        params={'AuthorName':'Rahul sheety'},)
+url = getConfig()['API']['endpoint']+ApiResources.getBookWithAuthorName
+params={'AuthorName':'Rahul sheety'}
+response = requests.get(url,
+                        params=params,)
 
 # print(response.text)
 # print(type(response.text))
