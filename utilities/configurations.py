@@ -5,4 +5,4 @@ def getConfig():
     return config
 
 def getPassword():
-    return 'QTPasd&7271'
+    return 'test'

@@ -29,10 +29,6 @@ json_response = delete_response.json()
 # print(type(json_response))
 print(json_response)
 
-#Authentication
-url = 'https://api.github.com/user'
-#verify=False
-github_response = requests.get(url,  auth=('sratnesh1991', getPassword()))
-print(github_response.status_code)
+
 
 
